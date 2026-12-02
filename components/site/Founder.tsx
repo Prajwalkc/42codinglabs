@@ -18,7 +18,7 @@ export function Founder() {
         <div className="founder-grid">
           <div className="founder-photo rv">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/team/prajwal-kc.jpg" alt="Prajwal KC" width={560} height={720} loading="lazy" />
+            <img src="/team/prajwal-kc.jpg" alt="Prajwal KC" width={720} height={900} loading="lazy" />
           </div>
           <div className="rv" style={{ ['--d' as string]: '.1s' }}>
             <h3>
