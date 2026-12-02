@@ -336,6 +336,19 @@ footer{border-top:1px solid var(--line);padding-block:72px 40px}
   background:linear-gradient(180deg,var(--line),transparent);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
 
 /* ---------- responsive ---------- */
+/* Founder: the person behind the studio */
+.founder-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;margin-top:56px;align-items:center}
+.founder-photo{border-radius:28px;overflow:hidden;border:1px solid var(--line);background:var(--surface);aspect-ratio:4/5;max-width:440px}
+.founder-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.founder h3{font-size:clamp(30px,3.4vw,42px);font-weight:500;letter-spacing:-.03em;line-height:1.15;margin:0 0 24px}
+.founder h3 span{color:var(--muted)}
+.founder .p{font-size:20px;line-height:1.6;color:var(--muted);margin:0}
+.founder-before{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--line)}
+.founder-before li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.founder-before li span{color:var(--muted);text-align:right}
+.founder-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+.founder-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+@media (max-width:960px){.founder-grid{grid-template-columns:1fr;gap:40px}.founder-photo{max-width:360px}}
 @media (max-width:1100px){
   .links{gap:0}
   .links a,.dd-btn{padding:8px 10px;font-size:13.5px}

@@ -57,8 +57,8 @@ export function AiSection() {
         <div className="chart-card rv" ref={card}>
           <div className="top">
             <div>
-              <small>Hours saved per week</small>
-              <div className="big">+{Math.round(312 * p)}%</div>
+              <small>Illustrative · hours saved per week</small>
+              <div className="big">Hours back</div>
             </div>
             <span className="trend">
               <svg width="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">

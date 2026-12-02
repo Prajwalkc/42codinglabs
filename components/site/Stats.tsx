@@ -5,7 +5,7 @@ import { useEffect, useRef } from 'react'
 const STATS = [
   { n: 10, suf: '+', label: 'Apps live on the stores' },
   { n: 8, suf: '+', label: 'Years of senior engineering' },
-  { n: 24, suf: 'h', label: 'Reply on every enquiry' },
+  { n: 1, suf: ' day', label: 'Reply on every enquiry (business days)' },
   { n: 100, suf: '%', label: 'Code ownership for clients' },
 ]
 

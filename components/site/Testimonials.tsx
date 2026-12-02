@@ -1,4 +1,5 @@
-// Sample layout only: these are placeholders, clearly labelled, until real client reviews exist.
+// Not on any page (removed 2 Dec 2026): the quotes below were placeholders. Bring the section back
+// only with real, named client reviews, and drop the "Sample" labels when you do.
 const Q = [
   ['We came in with a half-working Bolt prototype and left with an app in both stores two weeks later.', 'Founder, fintech startup'],
   ['They asked about our business before our features. The app we got was smaller than we planned and far better.', 'COO, travel operator'],

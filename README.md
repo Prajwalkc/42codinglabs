@@ -25,4 +25,5 @@ The form posts to Formspree. Copy `.env.example` to `.env.local` and set `NEXT_P
 ## Brand rules
 
 - Use the logo mark only as a logo (nav, footer, icons) and in two decorative spots (big footer mark, end of the reel). Write "42 Coding Labs" as text everywhere else.
-- Testimonials and the reel are marked as placeholders. Replace them with real reviews and footage before removing the labels.
+- The testimonials section is off the homepage until there are real, named client reviews (`components/site/Testimonials.tsx` still has the layout). No sample reviews, ratings or invented numbers anywhere on the site.
+- The reel is marked as a placeholder until real footage replaces it.

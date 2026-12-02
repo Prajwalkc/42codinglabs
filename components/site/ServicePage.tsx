@@ -9,7 +9,7 @@ export { StepLine as Steps } from './StepLine'
 export const stagger = (i: number, ms = 70): CSSProperties => ({ ['--d' as string]: `${(i * ms) / 1000}s` })
 
 /** Real facts from the home page stats, shown quietly under the hero CTAs. */
-const PROOF = ['10+ apps live on the stores', '8+ years senior engineering', 'Reply within 24h', '100% code ownership']
+const PROOF = ['10+ apps live on the stores', '8+ years senior engineering', 'Reply within 1 business day', '100% code ownership']
 
 /** Splits a heading line into words that rise in one after another, like the home hero. */
 function Words({ text, from }: { text: string; from: number }) {

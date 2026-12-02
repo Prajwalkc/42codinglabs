@@ -31,10 +31,10 @@ export function Apps() {
           <div className="phone-stage rv" style={{ ['--d' as string]: '.1s' }} aria-label="Example app screen">
             <div className="float-badge" style={{ left: '2%', top: '18%' }}>
               <span className="dot" />
-              <span><b>Build 1.4.2</b> passed review</span>
+              <span><b>iOS + Android</b> one codebase</span>
             </div>
             <div className="float-badge" style={{ right: 0, bottom: '16%', animationDelay: '-3s' }}>
-              <span><b>4.9</b> ★ avg rating</span>
+              <span><b>Offline</b> mode built in</span>
             </div>
             <div className="phone">
               <div className="scr">

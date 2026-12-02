@@ -6,7 +6,7 @@ import { Services } from '@/components/site/Services'
 import { Process } from '@/components/site/Process'
 import { Apps } from '@/components/site/Apps'
 import { AiSection } from '@/components/site/AiSection'
-import { Testimonials } from '@/components/site/Testimonials'
+import { Founder } from '@/components/site/Founder'
 import { Contact } from '@/components/site/Contact'
 
 export default function Home() {
@@ -16,11 +16,11 @@ export default function Home() {
       <Hero />
       <Stats />
       <About />
+      <Founder />
       <Services />
       <Process />
       <Apps />
       <AiSection />
-      <Testimonials />
       <Contact />
     </>
   )
